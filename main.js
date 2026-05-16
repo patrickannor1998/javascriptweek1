@@ -45,3 +45,17 @@ console.log(i<j)
 console.log(sneaker!==messi)
 console.log(h>g)
 console.log(e!=20)
+
+let age = 90
+let name = patrick
+
+let student = ["patrick", 90, "very single", "guava"]
+console.log (student[2])
+
+
+
+ let colleagues = ["rodney", "malon", "derrick", "golo", "fay"]
+       for (let i = 0; i <3 , colleagues length; i++ )
+    {
+       console.log(colleagues[i]);
+    }
